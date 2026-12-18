@@ -263,3 +263,12 @@ table.langs { width: 100%; border-collapse: collapse; }
 .numtab .nw { display: block; font-weight: 600; }
 .numtab .sub { display: block; font-size: 11px; color: var(--muted); }
 .num-rules { margin-bottom: 24px; }
+
+/* labfond 共通の帯（全サイト共通の部品。形を変えるときはほかのサイトもそろえる） */
+.lf-bar { background: var(--bg); border-bottom: 1px solid var(--line); font: 12px/1.4 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; color: var(--muted); }
+.lf-bar .wrap { display: flex; align-items: center; gap: 12px; min-height: 32px; }
+.lf-bar a { color: var(--ink); text-decoration: none; padding: 5px 0; }
+.lf-bar a:hover { text-decoration: underline; }
+.lf-home { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+.lf-home svg { width: 18px; height: 18px; display: block; }
+.lf-bar .lf-more { margin-left: auto; color: var(--muted); }
